@@ -22,11 +22,11 @@ The application follows a modular design, separating the **UI (View)** from the 
 
 ```mermaid
 graph TD
-    A[Main.py (UI Layer)] -->|User Input: Lat/Lon, Sat Selection| B[OrbitEngine.py (Physics Layer)]
-    A -->|Request Update| C[TLE Loader (Data Layer)]
-    B -->|SGP4 Propagation| D[Skyfield Library]
-    C -->|Fetch/Cache TLEs| E[CelesTrak API]
-    B -->|Return: Pass Times, Az/El, Ground Track| A
+    A["Main.py (UI Layer)"] -->|"User Input: Lat/Lon, Sat Selection"| B["OrbitEngine.py (Physics Layer)"]
+    A -->|"Request Update"| C["TLE Loader (Data Layer)"]
+    B -->|"SGP4 Propagation"| D["Skyfield Library"]
+    C -->|"Fetch/Cache TLEs"| E["CelesTrak API"]
+    B -->|"Return: Pass Times, Az/El, Ground Track"| A
 ```
 
 ### Key Modules:
