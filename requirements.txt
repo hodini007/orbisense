@@ -1,0 +1,6 @@
+customtkinter
+skyfield
+matplotlib
+requests
+numpy
+pillow

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller / Build
+build/
+dist/
+*.spec
+*.exe
+
+# Cache / App Data
+tle_cache/
+error_log.txt
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# IDE / Editor
+.vscode/
+.idea/
